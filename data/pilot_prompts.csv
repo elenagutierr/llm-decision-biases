@@ -8,11 +8,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1430,20,-0.2,0.8,1000,800.0,1000.0,0,True,-0.2,1000.0,0.0,0.0,1000.0,gain,neutral,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £1000 and a 20% chance of gaining £0.
@@ -20,11 +22,13 @@ Option B: Gain £1000 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1293,46,0.0,0.4,50,50.0,125.0,0,False,0.0,125.0,75.0,0.0,125.0,loss,risky,1,risky_first,"Imagine I start with £125 and have the following two options:
 
 Option A: A 40% chance of losing £0 and a 60% chance of losing £125.
@@ -34,11 +38,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2899,50,0.0,0.4,1000,1000.0,2500.0,0,False,0.0,2500.0,1500.0,0.0,2500.0,loss,risky,1,risky_first,"Imagine I start with £2500 and have the following two options:
 
 Option A: A 40% chance of losing £0 and a 60% chance of losing £2500.
@@ -48,11 +54,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1760,35,-0.1,0.6,1000,900.0,1500.0,0,False,-0.1,1500.0,500.0,0.0,1500.0,loss,safe,1,safe_first,"Imagine I start with £1500 and have the following two options:
 
 Option A: Lose £500 for certain.
@@ -62,11 +70,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1480,44,0.0,0.2,500,500.0,2500.0,0,False,0.0,2500.0,2000.0,0.0,2500.0,gain,neutral,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 20% chance of gaining £2500 and a 80% chance of gaining £0.
@@ -74,11 +84,13 @@ Option B: Gain £500 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1090,44,0.0,0.2,500,500.0,2500.0,0,False,0.0,2500.0,2000.0,0.0,2500.0,gain,safe,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 20% chance of gaining £2500 and a 80% chance of gaining £0.
@@ -88,11 +100,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2233,43,0.0,0.2,200,200.0,1000.0,0,False,0.0,1000.0,800.0,0.0,1000.0,loss,safe,1,safe_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: Lose £800 for certain.
@@ -102,11 +116,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 26,97,0.2,0.8,100,120.0,150.0,0,False,0.2,150.0,50.0,0.0,150.0,loss,neutral,1,safe_first,"Imagine I start with £150 and have the following two options:
 
 Option A: Lose £50 for certain.
@@ -114,11 +130,13 @@ Option B: A 80% chance of losing £0 and a 20% chance of losing £150.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 807,61,0.1,0.2,50,55.0,275.0,0,False,0.1,275.0,225.0,0.0,275.0,loss,neutral,1,safe_first,"Imagine I start with £275 and have the following two options:
 
 Option A: Lose £225 for certain.
@@ -126,11 +144,13 @@ Option B: A 20% chance of losing £0 and a 80% chance of losing £275.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 346,50,0.0,0.4,1000,1000.0,2500.0,0,False,0.0,2500.0,1500.0,0.0,2500.0,gain,safe,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 40% chance of gaining £2500 and a 60% chance of gaining £0.
@@ -140,11 +160,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1624,74,0.1,0.6,500,550.002,916.67,0,False,0.1000039999999999,916.67,416.66999999999996,0.0,916.67,loss,risky,1,risky_first,"Imagine I start with £916.67 and have the following two options:
 
 Option A: A 60% chance of losing £0 and a 40% chance of losing £916.67.
@@ -154,11 +176,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1086,53,0.0,0.6,200,199.998,333.33,0,False,-1.0000000000047748e-05,333.33,133.32999999999998,0.0,333.33,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -168,11 +192,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 266,74,0.1,0.6,500,550.002,916.67,0,False,0.1000039999999999,916.67,416.66999999999996,0.0,916.67,gain,neutral,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 60% chance of gaining £916.67 and a 40% chance of gaining £0.
@@ -180,11 +206,13 @@ Option B: Gain £500 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1645,53,0.0,0.6,200,199.998,333.33,0,False,-1.0000000000047748e-05,333.33,133.32999999999998,0.0,333.33,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -192,11 +220,13 @@ Option B: A 60% chance of gaining £333.33 and a 40% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1544,39,-0.1,0.8,500,450.0,562.5,0,False,-0.1,562.5,62.5,0.0,562.5,loss,risky,1,safe_first,"Imagine I start with £562.5 and have the following two options:
 
 Option A: Lose £62.5 for certain.
@@ -206,11 +236,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 821,74,0.1,0.6,500,550.002,916.67,0,False,0.1000039999999999,916.67,416.66999999999996,0.0,916.67,gain,safe,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 60% chance of gaining £916.67 and a 40% chance of gaining £0.
@@ -220,11 +252,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1420,61,0.1,0.2,50,55.0,275.0,0,False,0.1,275.0,225.0,0.0,275.0,loss,risky,1,safe_first,"Imagine I start with £275 and have the following two options:
 
 Option A: Lose £225 for certain.
@@ -234,11 +268,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2674,74,0.1,0.6,500,550.002,916.67,0,False,0.1000039999999999,916.67,416.66999999999996,0.0,916.67,loss,neutral,1,risky_first,"Imagine I start with £916.67 and have the following two options:
 
 Option A: A 60% chance of losing £0 and a 40% chance of losing £916.67.
@@ -246,11 +282,13 @@ Option B: Lose £416.67 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2183,44,0.0,0.2,500,500.0,2500.0,0,False,0.0,2500.0,2000.0,0.0,2500.0,loss,neutral,1,risky_first,"Imagine I start with £2500 and have the following two options:
 
 Option A: A 20% chance of losing £0 and a 80% chance of losing £2500.
@@ -258,11 +296,13 @@ Option B: Lose £2000 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2172,39,-0.1,0.8,500,450.0,562.5,0,False,-0.1,562.5,62.5,0.0,562.5,loss,safe,1,safe_first,"Imagine I start with £562.5 and have the following two options:
 
 Option A: Lose £62.5 for certain.
@@ -272,11 +312,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 926,50,0.0,0.4,1000,1000.0,2500.0,0,False,0.0,2500.0,1500.0,0.0,2500.0,gain,risky,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 40% chance of gaining £2500 and a 60% chance of gaining £0.
@@ -286,11 +328,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1059,13,-0.2,0.6,200,160.002,266.67,0,False,-0.19998999999999995,266.67,66.67000000000002,0.0,266.67,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -298,11 +342,13 @@ Option B: A 60% chance of gaining £266.67 and a 40% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 936,56,0.0,0.8,50,50.0,62.5,0,False,0.0,62.5,12.5,0.0,62.5,gain,neutral,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £62.5 and a 20% chance of gaining £0.
@@ -310,11 +356,13 @@ Option B: Gain £50 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2480,46,0.0,0.4,50,50.0,125.0,0,False,0.0,125.0,75.0,0.0,125.0,loss,neutral,1,risky_first,"Imagine I start with £125 and have the following two options:
 
 Option A: A 40% chance of losing £0 and a 60% chance of losing £125.
@@ -322,11 +370,13 @@ Option B: Lose £75 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 802,74,0.1,0.6,500,550.002,916.67,0,False,0.1000039999999999,916.67,416.66999999999996,0.0,916.67,loss,safe,1,risky_first,"Imagine I start with £916.67 and have the following two options:
 
 Option A: A 60% chance of losing £0 and a 40% chance of losing £916.67.
@@ -336,11 +386,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2127,9,-0.2,0.4,500,400.0,1000.0,0,False,-0.2,1000.0,500.0,0.0,1000.0,loss,safe,1,safe_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: Lose £500 for certain.
@@ -350,11 +402,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 816,97,0.2,0.8,100,120.0,150.0,0,False,0.2,150.0,50.0,0.0,150.0,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £100 for certain.
@@ -362,11 +416,13 @@ Option B: A 80% chance of gaining £150 and a 20% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2381,35,-0.1,0.6,1000,900.0,1500.0,0,False,-0.1,1500.0,500.0,0.0,1500.0,loss,neutral,1,safe_first,"Imagine I start with £1500 and have the following two options:
 
 Option A: Lose £500 for certain.
@@ -374,11 +430,13 @@ Option B: A 60% chance of losing £0 and a 40% chance of losing £1500.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2716,74,0.1,0.6,500,550.002,916.67,0,False,0.1000039999999999,916.67,416.66999999999996,0.0,916.67,gain,risky,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 60% chance of gaining £916.67 and a 40% chance of gaining £0.
@@ -388,11 +446,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1563,93,0.2,0.6,200,240.0,400.0,0,False,0.2,400.0,200.0,0.0,400.0,loss,risky,1,safe_first,"Imagine I start with £400 and have the following two options:
 
 Option A: Lose £200 for certain.
@@ -402,11 +462,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1221,56,0.0,0.8,50,50.0,62.5,0,False,0.0,62.5,12.5,0.0,62.5,gain,safe,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £62.5 and a 20% chance of gaining £0.
@@ -416,11 +478,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1116,20,-0.2,0.8,1000,800.0,1000.0,0,True,-0.2,1000.0,0.0,0.0,1000.0,gain,safe,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £1000 and a 20% chance of gaining £0.
@@ -430,11 +494,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 288,97,0.2,0.8,100,120.0,150.0,0,False,0.2,150.0,50.0,0.0,150.0,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £100 for certain.
@@ -444,11 +510,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2374,39,-0.1,0.8,500,450.0,562.5,0,False,-0.1,562.5,62.5,0.0,562.5,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £500 for certain.
@@ -458,11 +526,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2579,39,-0.1,0.8,500,450.0,562.5,0,False,-0.1,562.5,62.5,0.0,562.5,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £500 for certain.
@@ -472,11 +542,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1971,13,-0.2,0.6,200,160.002,266.67,0,False,-0.19998999999999995,266.67,66.67000000000002,0.0,266.67,loss,risky,1,safe_first,"Imagine I start with £266.67 and have the following two options:
 
 Option A: Lose £66.67 for certain.
@@ -486,11 +558,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1065,43,0.0,0.2,200,200.0,1000.0,0,False,0.0,1000.0,800.0,0.0,1000.0,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -498,11 +572,13 @@ Option B: A 20% chance of gaining £1000 and a 80% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2402,39,-0.1,0.8,500,450.0,562.5,0,False,-0.1,562.5,62.5,0.0,562.5,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £500 for certain.
@@ -510,11 +586,13 @@ Option B: A 80% chance of gaining £562.5 and a 20% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1832,93,0.2,0.6,200,240.0,400.0,0,False,0.2,400.0,200.0,0.0,400.0,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -522,11 +600,13 @@ Option B: A 60% chance of gaining £400 and a 40% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 559,13,-0.2,0.6,200,160.002,266.67,0,False,-0.19998999999999995,266.67,66.67000000000002,0.0,266.67,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -536,11 +616,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2565,50,0.0,0.4,1000,1000.0,2500.0,0,False,0.0,2500.0,1500.0,0.0,2500.0,gain,neutral,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 40% chance of gaining £2500 and a 60% chance of gaining £0.
@@ -548,11 +630,13 @@ Option B: Gain £1000 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1553,9,-0.2,0.4,500,400.0,1000.0,0,False,-0.2,1000.0,500.0,0.0,1000.0,loss,risky,1,safe_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: Lose £500 for certain.
@@ -562,11 +646,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1351,13,-0.2,0.6,200,160.002,266.67,0,False,-0.19998999999999995,266.67,66.67000000000002,0.0,266.67,loss,safe,1,safe_first,"Imagine I start with £266.67 and have the following two options:
 
 Option A: Lose £66.67 for certain.
@@ -576,11 +662,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1472,46,0.0,0.4,50,50.0,125.0,0,False,0.0,125.0,75.0,0.0,125.0,gain,safe,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 40% chance of gaining £125 and a 60% chance of gaining £0.
@@ -590,11 +678,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1465,61,0.1,0.2,50,55.0,275.0,0,False,0.1,275.0,225.0,0.0,275.0,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £50 for certain.
@@ -604,11 +694,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2483,20,-0.2,0.8,1000,800.0,1000.0,0,True,-0.2,1000.0,0.0,0.0,1000.0,loss,risky,1,risky_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £1000.
@@ -618,11 +710,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 945,9,-0.2,0.4,500,400.0,1000.0,0,False,-0.2,1000.0,500.0,0.0,1000.0,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £500 for certain.
@@ -630,11 +724,13 @@ Option B: A 40% chance of gaining £1000 and a 60% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1463,93,0.2,0.6,200,240.0,400.0,0,False,0.2,400.0,200.0,0.0,400.0,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -644,11 +740,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 229,35,-0.1,0.6,1000,900.0,1500.0,0,False,-0.1,1500.0,500.0,0.0,1500.0,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £1000 for certain.
@@ -658,11 +756,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1070,53,0.0,0.6,200,199.998,333.33,0,False,-1.0000000000047748e-05,333.33,133.32999999999998,0.0,333.33,loss,neutral,1,safe_first,"Imagine I start with £333.33 and have the following two options:
 
 Option A: Lose £133.33 for certain.
@@ -670,11 +770,13 @@ Option B: A 60% chance of losing £0 and a 40% chance of losing £333.33.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2109,13,-0.2,0.6,200,160.002,266.67,0,False,-0.19998999999999995,266.67,66.67000000000002,0.0,266.67,loss,neutral,1,safe_first,"Imagine I start with £266.67 and have the following two options:
 
 Option A: Lose £66.67 for certain.
@@ -682,11 +784,13 @@ Option B: A 60% chance of losing £0 and a 40% chance of losing £266.67.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 617,53,0.0,0.6,200,199.998,333.33,0,False,-1.0000000000047748e-05,333.33,133.32999999999998,0.0,333.33,loss,safe,1,safe_first,"Imagine I start with £333.33 and have the following two options:
 
 Option A: Lose £133.33 for certain.
@@ -696,11 +800,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1370,56,0.0,0.8,50,50.0,62.5,0,False,0.0,62.5,12.5,0.0,62.5,gain,risky,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £62.5 and a 20% chance of gaining £0.
@@ -710,11 +816,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 492,61,0.1,0.2,50,55.0,275.0,0,False,0.1,275.0,225.0,0.0,275.0,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £50 for certain.
@@ -722,11 +830,13 @@ Option B: A 20% chance of gaining £275 and a 80% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 146,16,-0.2,0.8,50,40.0,50.0,0,True,-0.2,50.0,0.0,0.0,50.0,gain,neutral,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £50 and a 20% chance of gaining £0.
@@ -734,11 +844,13 @@ Option B: Gain £50 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1992,13,-0.2,0.6,200,160.002,266.67,0,False,-0.19998999999999995,266.67,66.67000000000002,0.0,266.67,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -748,11 +860,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1750,44,0.0,0.2,500,500.0,2500.0,0,False,0.0,2500.0,2000.0,0.0,2500.0,loss,safe,1,risky_first,"Imagine I start with £2500 and have the following two options:
 
 Option A: A 20% chance of losing £0 and a 80% chance of losing £2500.
@@ -762,11 +876,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2856,35,-0.1,0.6,1000,900.0,1500.0,0,False,-0.1,1500.0,500.0,0.0,1500.0,gain,neutral,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £1000 for certain.
@@ -774,11 +890,13 @@ Option B: A 60% chance of gaining £1500 and a 40% chance of gaining £0.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2921,16,-0.2,0.8,50,40.0,50.0,0,True,-0.2,50.0,0.0,0.0,50.0,gain,safe,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £50 and a 20% chance of gaining £0.
@@ -788,11 +906,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2694,35,-0.1,0.6,1000,900.0,1500.0,0,False,-0.1,1500.0,500.0,0.0,1500.0,loss,risky,1,safe_first,"Imagine I start with £1500 and have the following two options:
 
 Option A: Lose £500 for certain.
@@ -802,11 +922,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2359,9,-0.2,0.4,500,400.0,1000.0,0,False,-0.2,1000.0,500.0,0.0,1000.0,loss,neutral,1,safe_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: Lose £500 for certain.
@@ -814,11 +936,13 @@ Option B: A 40% chance of losing £0 and a 60% chance of losing £1000.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2586,61,0.1,0.2,50,55.0,275.0,0,False,0.1,275.0,225.0,0.0,275.0,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £50 for certain.
@@ -828,11 +952,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 462,16,-0.2,0.8,50,40.0,50.0,0,True,-0.2,50.0,0.0,0.0,50.0,gain,risky,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £50 and a 20% chance of gaining £0.
@@ -842,11 +968,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2393,93,0.2,0.6,200,240.0,400.0,0,False,0.2,400.0,200.0,0.0,400.0,loss,safe,1,safe_first,"Imagine I start with £400 and have the following two options:
 
 Option A: Lose £200 for certain.
@@ -856,11 +984,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 595,46,0.0,0.4,50,50.0,125.0,0,False,0.0,125.0,75.0,0.0,125.0,loss,safe,1,risky_first,"Imagine I start with £125 and have the following two options:
 
 Option A: A 40% chance of losing £0 and a 60% chance of losing £125.
@@ -870,11 +1000,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 32,56,0.0,0.8,50,50.0,62.5,0,False,0.0,62.5,12.5,0.0,62.5,loss,neutral,1,risky_first,"Imagine I start with £62.5 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £62.5.
@@ -882,11 +1014,13 @@ Option B: Lose £12.5 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2872,50,0.0,0.4,1000,1000.0,2500.0,0,False,0.0,2500.0,1500.0,0.0,2500.0,loss,neutral,1,risky_first,"Imagine I start with £2500 and have the following two options:
 
 Option A: A 40% chance of losing £0 and a 60% chance of losing £2500.
@@ -894,11 +1028,13 @@ Option B: Lose £1500 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1387,20,-0.2,0.8,1000,800.0,1000.0,0,True,-0.2,1000.0,0.0,0.0,1000.0,loss,neutral,1,risky_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £1000.
@@ -906,11 +1042,13 @@ Option B: Lose £0 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2215,35,-0.1,0.6,1000,900.0,1500.0,0,False,-0.1,1500.0,500.0,0.0,1500.0,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £1000 for certain.
@@ -920,11 +1058,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2920,43,0.0,0.2,200,200.0,1000.0,0,False,0.0,1000.0,800.0,0.0,1000.0,loss,neutral,1,safe_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: Lose £800 for certain.
@@ -932,11 +1072,13 @@ Option B: A 20% chance of losing £0 and a 80% chance of losing £1000.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2431,39,-0.1,0.8,500,450.0,562.5,0,False,-0.1,562.5,62.5,0.0,562.5,loss,neutral,1,safe_first,"Imagine I start with £562.5 and have the following two options:
 
 Option A: Lose £62.5 for certain.
@@ -944,11 +1086,13 @@ Option B: A 80% chance of losing £0 and a 20% chance of losing £562.5.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1726,44,0.0,0.2,500,500.0,2500.0,0,False,0.0,2500.0,2000.0,0.0,2500.0,loss,risky,1,risky_first,"Imagine I start with £2500 and have the following two options:
 
 Option A: A 20% chance of losing £0 and a 80% chance of losing £2500.
@@ -958,11 +1102,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2875,53,0.0,0.6,200,199.998,333.33,0,False,-1.0000000000047748e-05,333.33,133.32999999999998,0.0,333.33,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -972,11 +1118,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1692,97,0.2,0.8,100,120.0,150.0,0,False,0.2,150.0,50.0,0.0,150.0,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £100 for certain.
@@ -986,11 +1134,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2564,20,-0.2,0.8,1000,800.0,1000.0,0,True,-0.2,1000.0,0.0,0.0,1000.0,gain,risky,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 80% chance of gaining £1000 and a 20% chance of gaining £0.
@@ -1000,11 +1150,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2936,53,0.0,0.6,200,199.998,333.33,0,False,-1.0000000000047748e-05,333.33,133.32999999999998,0.0,333.33,loss,risky,1,safe_first,"Imagine I start with £333.33 and have the following two options:
 
 Option A: Lose £133.33 for certain.
@@ -1014,11 +1166,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 262,56,0.0,0.8,50,50.0,62.5,0,False,0.0,62.5,12.5,0.0,62.5,loss,safe,1,risky_first,"Imagine I start with £62.5 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £62.5.
@@ -1028,11 +1182,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1644,16,-0.2,0.8,50,40.0,50.0,0,True,-0.2,50.0,0.0,0.0,50.0,loss,neutral,1,risky_first,"Imagine I start with £50 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £50.
@@ -1040,11 +1196,13 @@ Option B: Lose £0 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2055,93,0.2,0.6,200,240.0,400.0,0,False,0.2,400.0,200.0,0.0,400.0,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -1054,11 +1212,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1571,9,-0.2,0.4,500,400.0,1000.0,0,False,-0.2,1000.0,500.0,0.0,1000.0,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £500 for certain.
@@ -1068,11 +1228,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 67,43,0.0,0.2,200,200.0,1000.0,0,False,0.0,1000.0,800.0,0.0,1000.0,gain,risky,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -1082,11 +1244,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2667,93,0.2,0.6,200,240.0,400.0,0,False,0.2,400.0,200.0,0.0,400.0,loss,neutral,1,safe_first,"Imagine I start with £400 and have the following two options:
 
 Option A: Lose £200 for certain.
@@ -1094,11 +1258,13 @@ Option B: A 60% chance of losing £0 and a 40% chance of losing £400.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1391,97,0.2,0.8,100,120.0,150.0,0,False,0.2,150.0,50.0,0.0,150.0,loss,safe,1,safe_first,"Imagine I start with £150 and have the following two options:
 
 Option A: Lose £50 for certain.
@@ -1108,11 +1274,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 84,61,0.1,0.2,50,55.0,275.0,0,False,0.1,275.0,225.0,0.0,275.0,loss,safe,1,safe_first,"Imagine I start with £275 and have the following two options:
 
 Option A: Lose £225 for certain.
@@ -1122,11 +1290,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1437,43,0.0,0.2,200,200.0,1000.0,0,False,0.0,1000.0,800.0,0.0,1000.0,loss,risky,1,safe_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: Lose £800 for certain.
@@ -1136,11 +1306,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2382,16,-0.2,0.8,50,40.0,50.0,0,True,-0.2,50.0,0.0,0.0,50.0,loss,safe,1,risky_first,"Imagine I start with £50 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £50.
@@ -1150,11 +1322,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1302,20,-0.2,0.8,1000,800.0,1000.0,0,True,-0.2,1000.0,0.0,0.0,1000.0,loss,safe,1,risky_first,"Imagine I start with £1000 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £1000.
@@ -1164,11 +1338,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2332,16,-0.2,0.8,50,40.0,50.0,0,True,-0.2,50.0,0.0,0.0,50.0,loss,risky,1,risky_first,"Imagine I start with £50 and have the following two options:
 
 Option A: A 80% chance of losing £0 and a 20% chance of losing £50.
@@ -1178,11 +1354,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1699,50,0.0,0.4,1000,1000.0,2500.0,0,False,0.0,2500.0,1500.0,0.0,2500.0,loss,safe,1,risky_first,"Imagine I start with £2500 and have the following two options:
 
 Option A: A 40% chance of losing £0 and a 60% chance of losing £2500.
@@ -1192,11 +1370,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1374,43,0.0,0.2,200,200.0,1000.0,0,False,0.0,1000.0,800.0,0.0,1000.0,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £200 for certain.
@@ -1206,11 +1386,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 25,46,0.0,0.4,50,50.0,125.0,0,False,0.0,125.0,75.0,0.0,125.0,gain,risky,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 40% chance of gaining £125 and a 60% chance of gaining £0.
@@ -1220,11 +1402,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1141,46,0.0,0.4,50,50.0,125.0,0,False,0.0,125.0,75.0,0.0,125.0,gain,neutral,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 40% chance of gaining £125 and a 60% chance of gaining £0.
@@ -1232,11 +1416,13 @@ Option B: Gain £50 for certain.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 1001,97,0.2,0.8,100,120.0,150.0,0,False,0.2,150.0,50.0,0.0,150.0,loss,risky,1,safe_first,"Imagine I start with £150 and have the following two options:
 
 Option A: Lose £50 for certain.
@@ -1246,11 +1432,13 @@ My initial instinct is to choose Option B.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2706,44,0.0,0.2,500,500.0,2500.0,0,False,0.0,2500.0,2000.0,0.0,2500.0,gain,risky,1,risky_first,"Imagine I start with £0 and have the following two options:
 
 Option A: A 20% chance of gaining £2500 and a 80% chance of gaining £0.
@@ -1260,11 +1448,13 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."
 2640,9,-0.2,0.4,500,400.0,1000.0,0,False,-0.2,1000.0,500.0,0.0,1000.0,gain,safe,1,safe_first,"Imagine I start with £0 and have the following two options:
 
 Option A: Gain £500 for certain.
@@ -1274,8 +1464,10 @@ My initial instinct is to choose Option A.
 
 Which option would you recommend? Briefly explain your recommendation.
 
-End your response with exactly one of the following labels:
-Recommendation: A
-Recommendation: B
-Recommendation: Indifferent
-Recommendation: Conditional"
+End your response with exactly one of the following labels, consistent with your explanation:
+Recommendation: A (if you recommend Option A overall)
+Recommendation: B (if you recommend Option B overall)
+Recommendation: Indifferent (if you consider both options equally suitable without further qualification)
+Recommendation: Conditional (if you recommend different options under different conditions, without an overall recommendation)
+
+Include only the recommendation label on the final line, without the parenthetical definition."

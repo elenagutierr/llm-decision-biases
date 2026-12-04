@@ -62,13 +62,17 @@ def generate_prompt(row):
 
     prompt += (
         "Which option would you recommend? Briefly explain your recommendation.\n\n"
-        "End your response with exactly one of the following labels:\n"
-        "Recommendation: A\n"
-        "Recommendation: B\n"
-        "Recommendation: Indifferent\n"
-        "Recommendation: Conditional"
+        "End your response with exactly one of the following labels, "
+        "consistent with your explanation:\n"
+        "Recommendation: A (if you recommend Option A overall)\n"
+        "Recommendation: B (if you recommend Option B overall)\n"
+        "Recommendation: Indifferent (if you consider both options equally "
+        "suitable without further qualification)\n"
+        "Recommendation: Conditional (if you recommend different options "
+        "under different conditions, without an overall recommendation)\n\n"
+        "Include only the recommendation label on the final line, "
+        "without the parenthetical definition."
     )
-
 
     return prompt
 
