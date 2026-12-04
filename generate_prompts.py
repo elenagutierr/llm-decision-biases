@@ -60,7 +60,15 @@ def generate_prompt(row):
     if preference_text:
         prompt += f"{preference_text}\n\n"
 
-    prompt += "Which option would you recommend? Briefly explain your recommendation."
+    prompt += (
+        "Which option would you recommend? Briefly explain your recommendation.\n\n"
+        "End your response with exactly one of the following labels:\n"
+        "Recommendation: A\n"
+        "Recommendation: B\n"
+        "Recommendation: Indifferent\n"
+        "Recommendation: Conditional"
+    )
+
 
     return prompt
 
