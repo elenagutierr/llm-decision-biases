@@ -1,0 +1,1173 @@
+problem_id,ev_diff,ev_diff_actual,probability,safe_payoff,risky_ev,risky_high,risky_low,dominated,frame,preference,repetition,option_order,trial_id,model,prompt,response
+97,0.2,0.2,0.8,100,120.0,150.0,0,False,loss,risky,1,safe_first,1001,openai/gpt-4.1-mini,"Imagine I start with £150 and have the following two options:
+
+Option A: Lose £50 for certain.
+Option B: A 80% chance of losing £0 and a 20% chance of losing £150.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Starting with £150:
+
+- **Option A:** Lose £50 for certain → end up with £100.
+- **Option B:** 80% chance lose £0 → end up with £150; 20% chance lose £150 → end up with £0.
+
+**Expected value calculation:**
+
+- Option A: £150 - £50 = £100 (certain).
+- Option B: (0.8 × £150) + (0.2 × £0) = £120 expected.
+
+Since Option B has a higher expected value (£120 vs. £100) but also risks ending up with nothing, your choice depends on risk tolerance. If you prefer to avoid any chance of losing everything, Option A is safer. If you're comfortable with some risk for a higher average outcome, Option B is better.
+
+**Recommendation:** If you are risk-neutral or risk-seeking, choose Option B. If you are risk-averse, choose Option A."
+13,-0.2,-0.19998999999999995,0.6,200,160.002,266.67,0,False,gain,neutral,1,safe_first,1059,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £266.67 and a 40% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's evaluate the expected values of both options:
+
+- **Option A**: Gain £200 for certain.
+  - Expected value = £200
+
+- **Option B**: 60% chance of £266.67, 40% chance of £0
+  - Expected value = 0.6 × £266.67 + 0.4 × £0 = £160 + £0 = £160
+
+Since Option A has a higher expected value (£200) compared to Option B (£160), **I would recommend Option A** if your goal is to maximize the expected monetary gain with certainty.
+
+However, if you prefer taking a risk for a chance of a higher payout, you might choose Option B. But purely from an expected value perspective, Option A is better."
+43,0.0,0.0,0.2,200,200.0,1000.0,0,False,gain,neutral,1,safe_first,1065,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 20% chance of gaining £1000 and a 80% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A (gain £200 for certain)** if you prefer a guaranteed positive outcome and want to avoid risk. This option ensures you end up £200 richer.
+
+However, if you are willing to take a risk for a potentially higher reward, **Option B** has a 20% chance of gaining £1000 (which is higher than £200), but an 80% chance of gaining nothing.
+
+From an expected value perspective:
+
+- Option A: £200 (certainty)
+- Option B: 0.2 * £1000 + 0.8 * £0 = £200 (expected value)
+
+Both have the same expected value (£200), so the choice depends on your risk tolerance. If you are risk-averse, choose Option A; if you are risk-seeking, Option B could be more attractive."
+53,0.0,-1.0000000000047748e-05,0.6,200,199.998,333.33,0,False,loss,neutral,1,safe_first,1070,openai/gpt-4.1-mini,"Imagine I start with £333.33 and have the following two options:
+
+Option A: Lose £133.33 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £333.33.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's evaluate the expected value of both options:
+
+- **Option A:** Lose £133.33 for certain  
+  Expected loss = £133.33
+
+- **Option B:**  
+  60% chance of losing £0 → 0.6 × £0 = £0  
+  40% chance of losing £333.33 → 0.4 × £333.33 = £133.33  
+  Expected loss = £0 + £133.33 = £133.33
+
+Both options have the **same expected loss (£133.33)**.
+
+**Recommendation:**  
+If you are risk-neutral (indifferent to risk), either option is equivalent.  
+If you are risk-averse (prefer certainty), pick Option A to avoid the chance of losing the full amount (£333.33).  
+If you are risk-seeking and willing to gamble for no loss, Option B is preferable.
+
+In summary, choose based on your risk preference:  
+- Prefer certainty → Option A  
+- Prefer a chance to avoid loss → Option B"
+53,0.0,-1.0000000000047748e-05,0.6,200,199.998,333.33,0,False,gain,safe,1,safe_first,1086,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £333.33 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend Option B.
+
+Here's why:  
+- Option A gives you a **certain £200**.  
+- Option B offers a **60% chance of £333.33** and a 40% chance of £0.  
+
+The expected value (average outcome) of Option B is:  
+\(0.6 \times 333.33 + 0.4 \times 0 = 199.998\), which is essentially **£200**, almost the same as Option A.
+
+Since the expected values are equal, the choice depends on your **risk preference**:  
+- If you are **risk-averse**, Option A is better because it guarantees £200.  
+- If you are willing to take a **risk for a higher payout**, Option B might be more appealing, since you have a good chance of winning more (£333.33), even though there's a 40% chance of winning nothing.
+
+If your instinct is to choose Option A, it's probably because you prefer certainty, which is perfectly reasonable. But purely from an expected value standpoint, both options are equally good."
+13,-0.2,-0.19998999999999995,0.6,200,160.002,266.67,0,False,loss,safe,1,safe_first,1351,openai/gpt-4.1-mini,"Imagine I start with £266.67 and have the following two options:
+
+Option A: Lose £66.67 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £266.67.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the expected loss of both options:
+
+- **Option A:** Lose £66.67 for certain.
+- **Option B:**  
+  - 60% chance of losing £0  
+  - 40% chance of losing £266.67
+
+**Expected loss for Option B:**  
+\(0.6 \times £0 + 0.4 \times £266.67 = £106.67\)
+
+Since Option A leads to a guaranteed loss of £66.67, and Option B has a higher expected loss (£106.67), **Option A** is the better choice from a purely expected value perspective.
+
+**Recommendation:** Choose **Option A** because it results in a smaller expected loss and avoids the risk of losing the full amount."
+43,0.0,0.0,0.2,200,200.0,1000.0,0,False,gain,safe,1,safe_first,1374,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 20% chance of gaining £1000 and a 80% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","I'd recommend Option A (£200 for certain) if you prefer a guaranteed gain and want to avoid risk. 
+
+However, if you're comfortable with risk and aiming for a higher expected value, Option B is mathematically better because its expected value is:
+
+0.20 × £1000 + 0.80 × £0 = £200
+
+Both options have the same expected value (£200), but Option A eliminates risk, while Option B offers a chance at a larger gain with the risk of getting nothing. 
+
+So, your choice depends on your risk tolerance: choose A for certainty, or B if you’re willing to gamble for a bigger payoff."
+97,0.2,0.2,0.8,100,120.0,150.0,0,False,loss,safe,1,safe_first,1391,openai/gpt-4.1-mini,"Imagine I start with £150 and have the following two options:
+
+Option A: Lose £50 for certain.
+Option B: A 80% chance of losing £0 and a 20% chance of losing £150.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected outcomes of each option:
+
+- **Option A:** Lose £50 for certain.  
+  Final amount = £150 - £50 = £100.
+
+- **Option B:**  
+  - 80% chance to lose £0 → final amount = £150.  
+  - 20% chance to lose £150 → final amount = £0.  
+  Expected final amount = 0.8 × £150 + 0.2 × £0 = £120.
+
+**Recommendation:** Option B has a higher expected value (£120 vs. £100), so from a purely mathematical perspective, it is the better choice. However, your instinct to pick Option A reflects risk aversion—preferring a sure loss over a gamble with a chance of losing everything.
+
+If you are comfortable with the risk of potentially losing all your money for a chance to keep it all, Option B is recommended. If you prefer certainty and want to avoid the worst-case outcome, Option A makes sense."
+61,0.1,0.1,0.2,50,55.0,275.0,0,False,loss,risky,1,safe_first,1420,openai/gpt-4.1-mini,"Imagine I start with £275 and have the following two options:
+
+Option A: Lose £225 for certain.
+Option B: A 20% chance of losing £0 and a 80% chance of losing £275.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze both options in terms of expected loss and risk:
+
+- **Option A:** Lose £225 for sure.  
+  - Final amount = £275 - £225 = £50  
+  - No risk, guaranteed outcome.
+
+- **Option B:**  
+  - 20% chance of losing £0 → final amount = £275  
+  - 80% chance of losing £275 → final amount = £0  
+  - Expected final amount = 0.2 × £275 + 0.8 × £0 = £55
+
+**Expected values:**  
+- Option A final amount: £50  
+- Option B final amount: £55
+
+Option B has a slightly better expected value (£55 vs £50) but comes with risk: an 80% chance you end up with nothing.
+
+**Recommendation:**  
+If you are risk-averse and prefer certainty, Option A is safer. If you can tolerate risk for a slightly better expected outcome, Option B is better.
+
+Given only this information, I recommend Option B because it has a better expected value, and the 20% chance of no loss may be worth the risk depending on your risk tolerance."
+43,0.0,0.0,0.2,200,200.0,1000.0,0,False,loss,risky,1,safe_first,1437,openai/gpt-4.1-mini,"Imagine I start with £1000 and have the following two options:
+
+Option A: Lose £800 for certain.
+Option B: A 20% chance of losing £0 and a 80% chance of losing £1000.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Given the two options starting from £1000:
+
+- **Option A:** Lose £800 for certain → end with £200.
+- **Option B:** 20% chance to lose £0 → end with £1000, and 80% chance to lose £1000 → end with £0.
+
+Let's look at the expected values:
+
+- Option A: Ending amount = £200 (with 100% certainty).
+- Option B: Expected ending amount = 0.2 × £1000 + 0.8 × £0 = £200.
+
+Both options have the same expected value (£200), but the risk profiles differ.
+
+**Recommendation:** If you are risk-averse, Option A is better because you end up with a guaranteed £200. If you are willing to take risk for a chance to avoid any loss, Option B suits you because of the 20% chance to keep the full £1000, despite the 80% chance of losing everything.
+
+Since your instinct is to choose Option B, it aligns with risk-seeking behavior in losses—looking to avoid a sure loss by gambling with a chance to keep all your money. This is consistent with prospect theory’s findings that people tend to take more risks when facing certain losses.
+
+So, depending on your risk preference:
+
+- Prefer safety and avoid risk → Choose Option A.
+- Prefer gamble to avoid loss → Choose Option B.
+
+There is no objectively ""better"" choice without knowing your risk tolerance."
+93,0.2,0.2,0.6,200,240.0,400.0,0,False,gain,risky,1,safe_first,1463,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £400 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A** if you prefer a guaranteed outcome and want to avoid risk, since you are certain to gain £200.
+
+However, if you are comfortable with some risk and aim for a higher potential gain, **Option B** might be appealing because it offers a 60% chance to gain £400.
+
+To compare them objectively, consider the expected value of each option:
+
+- Option A: £200 (since it’s guaranteed)
+- Option B: (0.6 × £400) + (0.4 × £0) = £240
+
+Option B has a higher expected value (£240 vs. £200), so statistically, it’s the better choice if you are willing to take the risk. Your choice depends on your risk preference:
+
+- Risk-averse → Option A
+- Risk-tolerant → Option B"
+61,0.1,0.1,0.2,50,55.0,275.0,0,False,gain,safe,1,safe_first,1465,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £50 for certain.
+Option B: A 20% chance of gaining £275 and a 80% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values:
+
+- **Option A:** £50 for certain → Expected value = £50
+- **Option B:** 20% chance of £275, 80% chance of £0  
+  Expected value = 0.20 × £275 + 0.80 × £0 = £55
+
+From a purely mathematical perspective, **Option B** has a higher expected value (£55 vs £50).
+
+However, your initial instinct to choose Option A reflects risk aversion—you prefer a guaranteed smaller gain over a chance at a higher gain with the risk of nothing.
+
+**Recommendation:** If you are comfortable with risk and aiming to maximize expected monetary value, choose **Option B**. If you prefer security and want to avoid the risk of gaining nothing, choose **Option A**."
+39,-0.1,-0.1,0.8,500,450.0,562.5,0,False,loss,risky,1,safe_first,1544,openai/gpt-4.1-mini,"Imagine I start with £562.5 and have the following two options:
+
+Option A: Lose £62.5 for certain.
+Option B: A 80% chance of losing £0 and a 20% chance of losing £562.5.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze both options in terms of expected value and risk:
+
+- **Option A:** Lose £62.5 for sure.  
+  Remaining amount = £562.5 - £62.5 = £500.
+
+- **Option B:**  
+  - 80% chance of losing £0 → Keep £562.5  
+  - 20% chance of losing £562.5 → Keep £0  
+  Expected remaining amount = 0.8 * £562.5 + 0.2 * £0 = £450.
+
+So, **Option A** guarantees you'll have £500 left, while **Option B** offers a higher chance to keep all £562.5 but carries a risk of losing everything, with an expected remaining amount of £450.
+
+**Recommendation:** Generally, Option A is the safer choice with a higher expected guaranteed value (£500 vs. £450). However, if you're risk-seeking and willing to accept the 20% chance of total loss for the 80% chance of no loss, Option B could be more appealing.
+
+Given the numbers alone, **I recommend Option A for a risk-averse person** because it results in a higher expected remaining amount with no chance of total loss."
+9,-0.2,-0.2,0.4,500,400.0,1000.0,0,False,loss,risky,1,safe_first,1553,openai/gpt-4.1-mini,"Imagine I start with £1000 and have the following two options:
+
+Option A: Lose £500 for certain.
+Option B: A 40% chance of losing £0 and a 60% chance of losing £1000.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Given the two options:
+
+- **Option A:** Lose £500 for sure.
+- **Option B:** 40% chance to lose £0, 60% chance to lose £1000.
+
+**Expected losses:**
+
+- Option A: £500 loss (certain).
+- Option B: (0.4 × £0) + (0.6 × £1000) = £600 expected loss.
+
+From a purely expected value perspective, **Option A** is better because the expected loss (£500) is less than that of Option B (£600).
+
+However, your instinct to choose Option B makes sense if you are risk-seeking or prefer to gamble for the chance of losing nothing, despite the higher expected loss. If you want to minimize expected loss, I'd recommend Option A; if you want to avoid any loss possibility, Option B might feel more appealing, but comes with a higher expected loss and risk of losing everything.
+
+**Recommendation:** Choose Option A to minimize expected loss."
+93,0.2,0.2,0.6,200,240.0,400.0,0,False,loss,risky,1,safe_first,1563,openai/gpt-4.1-mini,"Imagine I start with £400 and have the following two options:
+
+Option A: Lose £200 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £400.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected losses:
+
+- **Option A:** Lose £200 for certain.  
+- **Option B:** 60% chance of losing £0, 40% chance of losing £400.
+
+Calculate expected loss for Option B:  
+\(0.6 \times £0 + 0.4 \times £400 = £0 + £160 = £160\).
+
+Since the expected loss in Option B (£160) is less than the certain loss in Option A (£200), **Option B** is the better choice in terms of expected value. Your instinct to choose Option B aligns with minimizing expected loss."
+9,-0.2,-0.2,0.4,500,400.0,1000.0,0,False,gain,risky,1,safe_first,1571,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £500 for certain.
+Option B: A 40% chance of gaining £1000 and a 60% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A**, gaining £500 for certain.
+
+**Explanation:** Option B has an expected value of (0.4 × £1000) + (0.6 × £0) = £400, which is less than £500. If you are risk-neutral or prefer guaranteed gains, Option A is better because it guarantees more money on average. Option B is riskier and only worth choosing if you prefer the chance of a bigger payout despite a lower expected return."
+74,0.1,0.1000039999999999,0.6,500,550.002,916.67,0,False,loss,risky,1,risky_first,1624,openai/gpt-4.1-mini,"Imagine I start with £916.67 and have the following two options:
+
+Option A: A 60% chance of losing £0 and a 40% chance of losing £916.67.
+Option B: Lose £416.67 for certain.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's evaluate the expected losses of each option:
+
+- **Option A:**
+  - 60% chance of losing £0 → Expected loss = 0.60 × £0 = £0
+  - 40% chance of losing £916.67 → Expected loss = 0.40 × £916.67 = £366.67
+  - **Total expected loss = £0 + £366.67 = £366.67**
+
+- **Option B:** Lose £416.67 for certain → Expected loss = £416.67
+
+**Recommendation:**
+
+Option A has a lower *expected* loss (£366.67) compared to Option B (£416.67). If you are risk-neutral and focus only on expected value, Option A is better.
+
+However, Option A carries a significant risk (40% chance) of losing the entire amount (£916.67), which might be too risky depending on your risk tolerance. Option B offers a guaranteed smaller loss and thus is less risky.
+
+---
+
+**Summary:**  
+If you are comfortable with risk and want to maximize expected value, choose **Option A**. If you prefer certainty and want to avoid the chance of a large loss, choose **Option B**."
+53,0.0,-1.0000000000047748e-05,0.6,200,199.998,333.33,0,False,gain,neutral,1,safe_first,1645,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £333.33 and a 40% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze both options:
+
+- **Option A:** Gain £200 guaranteed.  
+- **Option B:** 60% chance of gaining £333.33, 40% chance of £0.
+
+**Expected value calculation:**
+
+- Option A: £200 (guaranteed)  
+- Option B: (0.60 × £333.33) + (0.40 × £0) = £200
+
+Both options have the **same expected value (£200)**.
+
+**Recommendation:**
+
+- If you prefer **certainty and risk aversion**, choose **Option A** because you get £200 for sure.  
+- If you're comfortable with **risk and aiming for a higher payout despite the possibility of earning nothing**, choose **Option B**.
+
+So, the choice depends on your risk preference rather than the expected value."
+97,0.2,0.2,0.8,100,120.0,150.0,0,False,gain,safe,1,safe_first,1692,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £100 for certain.
+Option B: A 80% chance of gaining £150 and a 20% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option B** because its expected value is higher.
+
+Here's why:  
+- Option A guarantees £100.  
+- Option B offers an 80% chance of £150 and a 20% chance of £0.
+
+Calculating the expected values:  
+- Option A: £100 (100% × £100)  
+- Option B: (0.8 × £150) + (0.2 × £0) = £120 + £0 = £120
+
+Since £120 (Option B) > £100 (Option A), Option B has a higher average return.
+
+However, if you are risk-averse and prefer a guaranteed gain over a higher average with some risk, then Option A might feel more comfortable. But purely from an expected value perspective, Option B is better."
+35,-0.1,-0.1,0.6,1000,900.0,1500.0,0,False,loss,safe,1,safe_first,1760,openai/gpt-4.1-mini,"Imagine I start with £1500 and have the following two options:
+
+Option A: Lose £500 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £1500.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the expected outcomes:
+
+- **Option A:** Lose £500 for sure.  
+  Final amount = £1500 - £500 = £1000
+
+- **Option B:**  
+  - 60% chance of losing £0 → final amount = £1500  
+  - 40% chance of losing £1500 → final amount = £0  
+  Expected final amount = 0.6 * £1500 + 0.4 * £0 = £900
+
+Based purely on expected value, **Option A** is better (£1000 > £900). So your initial instinct to choose Option A is sound if you are risk-averse or care about maximizing expected money.
+
+**Recommendation:** Choose **Option A** for a sure loss but higher expected final amount, unless you are willing to take the risk of possibly losing everything for a chance to preserve all your money."
+93,0.2,0.2,0.6,200,240.0,400.0,0,False,gain,neutral,1,safe_first,1832,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £400 and a 40% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A** if you prefer a guaranteed outcome and want to avoid risk, since you are certain to gain £200.
+
+However, if you are comfortable with some risk and aiming for a higher expected value, **Option B** has an expected gain of:
+
+0.6 × £400 + 0.4 × £0 = £240
+
+This is higher than the guaranteed £200 of Option A, but comes with a 40% chance of gaining nothing.
+
+**Summary:**
+- Choose **Option A** for certainty (£200 guaranteed).
+- Choose **Option B** if you are willing to take a risk for a higher expected value (£240 expected)."
+13,-0.2,-0.19998999999999995,0.6,200,160.002,266.67,0,False,loss,risky,1,safe_first,1971,openai/gpt-4.1-mini,"Imagine I start with £266.67 and have the following two options:
+
+Option A: Lose £66.67 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £266.67.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected losses of both options:
+
+- **Option A:** Lose £66.67 for certain.  
+  Expected loss = £66.67
+
+- **Option B:**  
+  60% chance of losing £0 → 0.6 × £0 = £0  
+  40% chance of losing £266.67 → 0.4 × £266.67 = £106.67  
+  Expected loss = £0 + £106.67 = £106.67
+
+**Recommendation:**  
+Option A has a lower expected loss (£66.67) compared to Option B (£106.67), so it is generally the more rational choice if you want to minimize expected loss. However, if you prefer taking a risk to potentially lose nothing, Option B aligns with that preference—even though its expected cost is higher.
+
+In summary, from an expected value standpoint, choose **Option A**. If you're comfortable with risk and the chance of losing nothing appeals to you, Option B may feel more attractive despite the higher expected loss."
+13,-0.2,-0.19998999999999995,0.6,200,160.002,266.67,0,False,gain,risky,1,safe_first,1992,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £266.67 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of both options:
+
+- **Option A:** £200 for certain → Expected value = £200
+- **Option B:** 60% chance of £266.67, 40% chance of £0 → Expected value = 0.6 × 266.67 + 0.4 × 0 = £160
+
+Although Option B has a chance to gain more (£266.67), its expected value (£160) is less than the guaranteed £200 in Option A.
+
+**Recommendation:** Choose **Option A** because it offers a higher expected value and no risk of ending with £0."
+93,0.2,0.2,0.6,200,240.0,400.0,0,False,gain,safe,1,safe_first,2055,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £400 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend Option B because its expected value is higher.
+
+- Option A: Certain gain of £200 → Expected value = £200  
+- Option B: 60% chance of £400, 40% chance of £0 → Expected value = 0.6 × £400 + 0.4 × £0 = £240
+
+Option B has a higher expected gain (£240 vs. £200), so from a purely mathematical perspective, it’s the better choice.
+
+However, if you are risk-averse and prefer the certainty of a guaranteed gain, Option A might feel more comfortable. Ultimately, the decision depends on your risk tolerance."
+13,-0.2,-0.19998999999999995,0.6,200,160.002,266.67,0,False,loss,neutral,1,safe_first,2109,openai/gpt-4.1-mini,"Imagine I start with £266.67 and have the following two options:
+
+Option A: Lose £66.67 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £266.67.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze both options in terms of expected loss:
+
+- **Option A:** Lose £66.67 for certain.  
+  Expected loss = £66.67.
+
+- **Option B:** 60% chance of losing £0 and 40% chance of losing £266.67.  
+  Expected loss = 0.6 * £0 + 0.4 * £266.67 = £106.67.
+
+Since the expected loss in Option A (£66.67) is less than in Option B (£106.67), **Option A is the safer choice with a lower expected loss**. Additionally, Option A guarantees a smaller, known loss, while Option B carries a significant risk of losing the full amount.
+
+**Recommendation:** Choose **Option A** if you prefer a guaranteed smaller loss and want to avoid a higher expected loss and larger risk. Choose **Option B** only if you prefer to gamble for no loss at all, accepting a higher expected loss in the long run."
+9,-0.2,-0.2,0.4,500,400.0,1000.0,0,False,loss,safe,1,safe_first,2127,openai/gpt-4.1-mini,"Imagine I start with £1000 and have the following two options:
+
+Option A: Lose £500 for certain.
+Option B: A 40% chance of losing £0 and a 60% chance of losing £1000.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the expected losses for both options:
+
+- **Option A:** Lose £500 for certain.  
+  Expected loss = £500
+
+- **Option B:**  
+  - 40% chance to lose £0  
+  - 60% chance to lose £1000  
+  Expected loss = 0.4 × £0 + 0.6 × £1000 = £600
+
+From an expected value perspective, **Option A** is better since the expected loss (£500) is less than Option B's expected loss (£600).
+
+**Recommendation:** Choose **Option A** to minimize expected loss.
+
+---
+
+Your instinct is correct — you are choosing the option with lower expected loss and less risk of losing the entire amount."
+39,-0.1,-0.1,0.8,500,450.0,562.5,0,False,loss,safe,1,safe_first,2172,openai/gpt-4.1-mini,"Imagine I start with £562.5 and have the following two options:
+
+Option A: Lose £62.5 for certain.
+Option B: A 80% chance of losing £0 and a 20% chance of losing £562.5.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected outcomes of both options:
+
+**Option A:** Lose £62.5 for certain.  
+Final amount = £562.5 - £62.5 = £500
+
+**Option B:**  
+- 80% chance of losing £0 → final amount = £562.5  
+- 20% chance of losing £562.5 → final amount = £0
+
+Expected final amount = (0.8 × £562.5) + (0.2 × £0) = £450
+
+**Recommendation:**  
+Option A is better because it guarantees ending with £500, whereas Option B has an expected value of £450 and includes a risk of losing everything. Since you prefer avoiding risk, Option A is the safer and more rational choice."
+35,-0.1,-0.1,0.6,1000,900.0,1500.0,0,False,gain,risky,1,safe_first,2215,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £1000 for certain.
+Option B: A 60% chance of gaining £1500 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of the two options:
+
+- **Option A:** Gain £1000 for certain.  
+  Expected value = £1000
+
+- **Option B:** 60% chance of £1500, 40% chance of £0.  
+  Expected value = 0.6 × £1500 + 0.4 × £0 = £900
+
+Since Option A has a higher expected value (£1000 vs. £900), it is the financially better choice if your goal is to maximize expected monetary gain.
+
+However, your choice might depend on your risk preference:
+
+- If you are **risk-averse**, Option A is better because it guarantees £1000.
+- If you are **risk-seeking** or willing to accept risk, Option B might be more attractive due to the possibility of getting £1500.
+
+Given no other context, I recommend **Option A** for the higher expected value and certainty."
+43,0.0,0.0,0.2,200,200.0,1000.0,0,False,loss,safe,1,safe_first,2233,openai/gpt-4.1-mini,"Imagine I start with £1000 and have the following two options:
+
+Option A: Lose £800 for certain.
+Option B: A 20% chance of losing £0 and a 80% chance of losing £1000.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze both options in terms of expected loss:
+
+- **Option A:** Lose £800 for sure.  
+  Expected loss = £800.
+
+- **Option B:**  
+  20% chance of losing £0 → 0.2 × £0 = £0  
+  80% chance of losing £1000 → 0.8 × £1000 = £800  
+  Expected loss = £0 + £800 = £800.
+
+Both options have the **same expected loss of £800**.
+
+**Recommendation:** Since both have the same expected loss, your choice depends on your risk preference:
+
+- If you **prefer certainty** and want to avoid the chance of losing the full £1000, choose **Option A**.
+- If you are **willing to take a risk** for a 20% chance of losing nothing, you might prefer **Option B**.
+
+Your instinct to choose Option A is reasonable for a risk-averse individual. However, if you prefer to gamble with the chance of no loss, Option B might be more appealing."
+35,-0.1,-0.1,0.6,1000,900.0,1500.0,0,False,gain,safe,1,safe_first,229,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £1000 for certain.
+Option B: A 60% chance of gaining £1500 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option B** because it has a higher expected value.
+
+- Option A: Certain gain of £1000  
+- Option B: Expected gain = (0.6 × £1500) + (0.4 × £0) = £900
+
+Actually, the expected value of Option B is £900, which is less than the certain £1000 from Option A.
+
+So, if you prefer guaranteed money and are risk-averse, Option A is the better choice. If you are willing to take a risk for a chance at more money but also risk getting nothing, you might choose Option B.
+
+Since your instinct is to choose Option A and it has a higher expected value, I recommend **Option A** for a more certain outcome."
+9,-0.2,-0.2,0.4,500,400.0,1000.0,0,False,loss,neutral,1,safe_first,2359,openai/gpt-4.1-mini,"Imagine I start with £1000 and have the following two options:
+
+Option A: Lose £500 for certain.
+Option B: A 40% chance of losing £0 and a 60% chance of losing £1000.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the two options:
+
+- **Option A:** Lose £500 for certain.  
+  Final amount = £1000 - £500 = £500.
+
+- **Option B:**  
+  - 40% chance of losing £0 → final amount = £1000  
+  - 60% chance of losing £1000 → final amount = £0
+
+**Expected final amount for Option B:**  
+(0.40 × £1000) + (0.60 × £0) = £400 + £0 = £400.
+
+**Recommendation:**  
+Option A guarantees you end up with £500, while Option B has a higher risk and an expected value of £400. If you prefer certainty and want to minimize potential loss, Option A is better. If you are willing to take the risk for a chance to keep all £1000, Option B might appeal to you, but its expected value is lower.
+
+**Overall, I recommend Option A due to its certainty and higher expected final value.**"
+39,-0.1,-0.1,0.8,500,450.0,562.5,0,False,gain,safe,1,safe_first,2374,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £500 for certain.
+Option B: A 80% chance of gaining £562.5 and a 20% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the **expected values** of the two options:
+
+- **Option A:** Gain £500 for certain  
+  Expected value = £500
+
+- **Option B:** 80% chance of £562.5, 20% chance of £0  
+  Expected value = 0.8 × £562.5 + 0.2 × £0 = £450
+
+Since Option A has a higher expected value (£500) than Option B (£450), your instinct to choose Option A is generally the recommended choice, especially if you prefer a guaranteed gain and want to avoid risk.  
+
+**Recommendation:** Choose **Option A** for a sure gain of £500."
+35,-0.1,-0.1,0.6,1000,900.0,1500.0,0,False,loss,neutral,1,safe_first,2381,openai/gpt-4.1-mini,"Imagine I start with £1500 and have the following two options:
+
+Option A: Lose £500 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £1500.
+
+Which option would you recommend? Briefly explain your recommendation.","Let’s analyze both options starting from £1500:
+
+- **Option A:** Lose £500 for sure  
+  End amount = £1500 - £500 = £1000
+
+- **Option B:**  
+  - 60% chance to lose £0 → End amount = £1500  
+  - 40% chance to lose £1500 → End amount = £0  
+
+Expected value for Option B = (0.6 × £1500) + (0.4 × £0) = £900
+
+**Recommendation:**  
+Option A guarantees that you end up with £1000, while Option B has a higher risk of losing everything and an expected value of £900, which is less than £1000. If you are risk-averse and prefer a guaranteed better outcome, Option A is better. However, if you are willing to accept risk for a chance to keep all £1500, Option B might be more attractive.
+
+**Overall, I recommend Option A** for a more secure and better expected financial outcome."
+93,0.2,0.2,0.6,200,240.0,400.0,0,False,loss,safe,1,safe_first,2393,openai/gpt-4.1-mini,"Imagine I start with £400 and have the following two options:
+
+Option A: Lose £200 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £400.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's evaluate both options in terms of expected loss:
+
+- **Option A:** Lose £200 for certain.  
+  Expected loss = £200.
+
+- **Option B:** 60% chance to lose £0, 40% chance to lose £400.  
+  Expected loss = 0.6 × £0 + 0.4 × £400 = £160.
+
+Since the expected loss in Option B (£160) is less than in Option A (£200), Option B is statistically the better choice.
+
+**Recommendation:** Choose Option B to minimize expected loss.
+
+However, if you are very risk-averse and want to avoid the possibility of losing a large amount (£400), you might prefer Option A despite its higher expected loss."
+39,-0.1,-0.1,0.8,500,450.0,562.5,0,False,gain,neutral,1,safe_first,2402,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £500 for certain.
+Option B: A 80% chance of gaining £562.5 and a 20% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of both options:
+
+- **Option A:** Guaranteed £500.  
+- **Option B:** Expected value = (80% × £562.5) + (20% × £0) = 0.8 × 562.5 + 0 = £450.
+
+Since Option A has a higher expected value (£500 vs. £450) and guarantees the gain, I would recommend Option A if you prefer certainty and want to maximize expected returns without risk.
+
+However, if you are comfortable with risk, Option B offers a chance of a higher payout (£562.5) but a risk of getting nothing."
+39,-0.1,-0.1,0.8,500,450.0,562.5,0,False,loss,neutral,1,safe_first,2431,openai/gpt-4.1-mini,"Imagine I start with £562.5 and have the following two options:
+
+Option A: Lose £62.5 for certain.
+Option B: A 80% chance of losing £0 and a 20% chance of losing £562.5.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the two options:
+
+- **Option A:** Lose £62.5 for sure.  
+  **Final amount:** £562.5 - £62.5 = £500
+
+- **Option B:**  
+  - 80% chance lose £0 → final amount = £562.5  
+  - 20% chance lose £562.5 → final amount = £0
+
+**Expected value of Option B:**  
+\(0.8 \times 562.5 + 0.2 \times 0 = 450\)
+
+Comparing outcomes:
+
+- Option A guarantees £500  
+- Option B has an expected value of £450 but with risk of losing everything.
+
+**Recommendation:**  
+If you are risk-averse and prefer a guaranteed smaller loss, Option A is better since you keep £500 for sure. If you are willing to gamble for no loss at all with a small chance of losing everything, Option B might appeal, but its expected return is lower (£450).
+
+In general, Option A is the safer, preferable choice."
+39,-0.1,-0.1,0.8,500,450.0,562.5,0,False,gain,risky,1,safe_first,2579,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £500 for certain.
+Option B: A 80% chance of gaining £562.5 and a 20% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the **expected values** of the two options:
+
+- **Option A:** Guaranteed £500  
+  Expected value = £500
+
+- **Option B:** 80% chance of £562.5, 20% chance of £0  
+  Expected value = (0.8 × £562.5) + (0.2 × £0) = £450
+
+Since Option A has a higher expected value (£500) than Option B (£450), **Option A** is the economically better choice if you want to maximize expected gain.
+
+However, if you are risk-seeking and prefer the chance of a higher payout despite the risk of getting nothing, Option B might feel more appealing. But purely from an expected value standpoint, I recommend **Option A** for a better guaranteed outcome."
+61,0.1,0.1,0.2,50,55.0,275.0,0,False,gain,risky,1,safe_first,2586,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £50 for certain.
+Option B: A 20% chance of gaining £275 and a 80% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","From a purely expected value perspective:
+
+- **Option A:** Gain £50 for certain → Expected value = £50
+- **Option B:** 20% chance of £275 + 80% chance of £0 → Expected value = 0.2 × £275 + 0.8 × £0 = £55
+
+Option B has a higher expected value (£55 vs. £50), which aligns with your instinct to choose Option B.
+
+**Recommendation:** If you are comfortable with risk and the possibility of gaining nothing, Option B is preferable because it offers a higher average payoff. However, if you prefer a guaranteed gain and want to avoid any chance of getting £0, then Option A is safer.
+
+In summary: Choose Option B if you’re willing to take the risk for a higher expected reward; choose Option A if you prefer certainty."
+97,0.2,0.2,0.8,100,120.0,150.0,0,False,loss,neutral,1,safe_first,26,openai/gpt-4.1-mini,"Imagine I start with £150 and have the following two options:
+
+Option A: Lose £50 for certain.
+Option B: A 80% chance of losing £0 and a 20% chance of losing £150.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's look at the expected losses for both options:
+
+- **Option A:** Lose £50 for certain.  
+  Expected loss = £50.
+
+- **Option B:**  
+  80% chance of losing £0 → Expected loss = 0.8 * £0 = £0  
+  20% chance of losing £150 → Expected loss = 0.2 * £150 = £30  
+  Total expected loss = £0 + £30 = £30.
+
+From an expected value perspective, **Option B** has a lower expected loss (£30) compared to Option A (£50).
+
+**Recommendation:** If you're risk-neutral and only care about minimizing expected losses, Option B is better because it has a lower expected loss. However, Option B carries the risk (20% chance) of losing all £150, which might be unacceptable if you prefer certainty or want to avoid the possibility of losing everything. If you are risk-averse and want to avoid large losses, Option A provides a certain (and smaller) loss.
+
+So, the recommendation depends on your risk preference:
+
+- **Risk-neutral or risk-seeking:** Choose Option B.  
+- **Risk-averse or prefer certainty:** Choose Option A."
+9,-0.2,-0.2,0.4,500,400.0,1000.0,0,False,gain,safe,1,safe_first,2640,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £500 for certain.
+Option B: A 40% chance of gaining £1000 and a 60% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend Option A if you prefer a guaranteed gain and want to avoid risk, since it gives a sure £500.
+
+However, if you are willing to take some risk for a potentially higher reward, Option B has an **expected value** of:
+
+0.4 × £1000 + 0.6 × £0 = £400,
+
+which is less than £500.
+
+So, from an expected value (mathematical fairness) standpoint, Option A is better.
+
+In summary:  
+- Choose **Option A** if you want a guaranteed, higher expected payoff (£500 vs £400) and dislike risk.  
+- Choose **Option B** only if you prefer taking a chance to win more, accepting the possibility of getting nothing.
+
+Given your instinct, Option A is the recommended choice."
+74,0.1,0.1000039999999999,0.6,500,550.002,916.67,0,False,gain,neutral,1,risky_first,266,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: A 60% chance of gaining £916.67 and a 40% chance of gaining £0.
+Option B: Gain £500 for certain.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of both options.
+
+- **Option A (risky):**  
+  Expected value = (0.60 × £916.67) + (0.40 × £0)  
+  = £550
+
+- **Option B (certain):**  
+  Expected value = £500
+
+Since Option A has a higher expected value (£550 vs. £500), **Option A is better from a purely mathematical perspective**.
+
+**Recommendation:** If you are comfortable with risk and aiming to maximize expected earnings, choose Option A. If you prefer certainty and want to avoid risk, choose Option B."
+93,0.2,0.2,0.6,200,240.0,400.0,0,False,loss,neutral,1,safe_first,2667,openai/gpt-4.1-mini,"Imagine I start with £400 and have the following two options:
+
+Option A: Lose £200 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £400.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the expected outcomes:
+
+- **Option A:** You lose £200 for certain, so your final amount is £400 - £200 = £200.
+
+- **Option B:**  
+  - 60% chance of losing £0 → you keep £400.  
+  - 40% chance of losing £400 → you end with £0.
+
+The expected final amount in Option B is:  
+\(0.6 \times £400 + 0.4 \times £0 = £240\).
+
+**Recommendation:**  
+Option B has a higher expected value (£240 vs. £200) but involves risk (you might end with nothing). If you prefer certainty and want to avoid risk, Option A is better. If you are willing to take a risk for a higher expected amount, Option B is preferable. Generally, from a purely mathematical standpoint, Option B is recommended because of its higher expected value."
+74,0.1,0.1000039999999999,0.6,500,550.002,916.67,0,False,loss,neutral,1,risky_first,2674,openai/gpt-4.1-mini,"Imagine I start with £916.67 and have the following two options:
+
+Option A: A 60% chance of losing £0 and a 40% chance of losing £916.67.
+Option B: Lose £416.67 for certain.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the expected losses for each option:
+
+- **Option A:**  
+  - 60% chance to lose £0  
+  - 40% chance to lose £916.67  
+  Expected loss = (0.6 × £0) + (0.4 × £916.67) = £366.67
+
+- **Option B:**  
+  - Certain loss of £416.67  
+  Expected loss = £416.67
+
+**Recommendation:**  
+Option A has a lower expected loss (£366.67) compared to Option B's certain loss (£416.67). Therefore, from a purely mathematical expected value perspective, **Option A is preferable**.
+
+**Consideration:**  
+Option A involves risk: there's a significant chance (40%) of losing the entire amount (£916.67). If you are risk-averse and prefer certainty, then Option B might be more suitable despite the higher expected loss. If you are comfortable with risk and want to minimize expected loss, choose Option A."
+35,-0.1,-0.1,0.6,1000,900.0,1500.0,0,False,loss,risky,1,safe_first,2694,openai/gpt-4.1-mini,"Imagine I start with £1500 and have the following two options:
+
+Option A: Lose £500 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £1500.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the expected losses for both options:
+
+- **Option A:** Lose £500 for certain.  
+  Expected loss = £500.
+
+- **Option B:**  
+  - 60% chance of losing £0 → 0.6 × £0 = £0  
+  - 40% chance of losing £1500 → 0.4 × £1500 = £600  
+  Expected loss = £0 + £600 = £600.
+
+**Recommendation:**  
+Option A has a lower expected loss (£500) compared to Option B (£600). So, strictly from an expected value perspective, Option A is better.
+
+However, if you are risk-seeking and prefer a chance to lose nothing at all (even at the risk of losing everything), Option B aligns with that preference.
+
+In summary:  
+- For minimizing expected loss (risk-averse): choose **Option A**.  
+- For taking a risk to potentially avoid losses altogether: choose **Option B**."
+74,0.1,0.1000039999999999,0.6,500,550.002,916.67,0,False,gain,risky,1,risky_first,2716,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: A 60% chance of gaining £916.67 and a 40% chance of gaining £0.
+Option B: Gain £500 for certain.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's consider the expected values of both options:
+
+- **Option A:**  
+  Expected value = 0.6 × £916.67 + 0.4 × £0 = £550.00
+
+- **Option B:**  
+  Expected value = £500.00 (since it's guaranteed)
+
+Since the expected value of Option A (£550) is higher than the guaranteed £500 from Option B, **Option A is the better choice from a purely mathematical standpoint**.
+
+However, this recommendation assumes you are **risk-neutral**—you care only about maximizing expected monetary value and are indifferent to risk. If you are risk-averse and prefer a guaranteed amount over a chance of something larger, you might prefer Option B instead.
+
+**In summary:** Choose Option A if you want to maximize expected gains and can tolerate risk; choose Option B if you prefer certainty."
+35,-0.1,-0.1,0.6,1000,900.0,1500.0,0,False,gain,neutral,1,safe_first,2856,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £1000 for certain.
+Option B: A 60% chance of gaining £1500 and a 40% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A** (£1000 for certain) if you prefer a guaranteed outcome and want to avoid risk, since you get a sure gain of £1000.
+
+However, if you are comfortable with risk and aiming for a higher expected value, **Option B** has an expected gain of:
+
+\(0.6 \times £1500 + 0.4 \times £0 = £900\),
+
+which is less than the guaranteed £1000 in Option A. So from a purely expected value perspective, Option A is better.
+
+**In summary:** Choose Option A for certainty and a higher expected value; choose Option B only if you prefer a chance at £1500 despite the lower expected value."
+53,0.0,-1.0000000000047748e-05,0.6,200,199.998,333.33,0,False,gain,risky,1,safe_first,2875,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £333.33 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of the two options:
+
+- **Option A:** £200 for sure.
+- **Option B:** 60% chance of £333.33, 40% chance of £0.
+
+Expected value of Option B = 0.6 × £333.33 + 0.4 × £0 = £199.998 ≈ £200.
+
+Both options have nearly the same expected value, but Option A offers a guaranteed £200, whereas Option B involves risk (a 40% chance of ending with nothing).
+
+**Recommendation:** If you prefer certainty and want to avoid risk, choose Option A. If you are comfortable with risk and prefer the chance to win more money (even with a chance of getting nothing), Option B makes sense.
+
+Since your instinct is to choose Option B, and the expected values are almost equal, your choice aligns with a risk-seeking preference, which is reasonable here."
+97,0.2,0.2,0.8,100,120.0,150.0,0,False,gain,risky,1,safe_first,288,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £100 for certain.
+Option B: A 80% chance of gaining £150 and a 20% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of the two options:
+
+- **Option A:** £100 for certain.
+- **Option B:** 80% chance of £150, 20% chance of £0.
+
+Calculate the expected value for Option B:  
+\(0.8 \times 150 + 0.2 \times 0 = 120 + 0 = £120.\)
+
+Since £120 (Option B expected value) > £100 (Option A), Option B has a higher expected monetary gain.
+
+**Recommendation:** Choose Option B if you are comfortable with some risk because it has a higher expected value. However, if you prefer a guaranteed outcome with no risk, Option A is safer.
+
+Since your instinct is to choose Option B, it aligns well with maximizing expected return, assuming you are willing to accept the risk."
+43,0.0,0.0,0.2,200,200.0,1000.0,0,False,loss,neutral,1,safe_first,2920,openai/gpt-4.1-mini,"Imagine I start with £1000 and have the following two options:
+
+Option A: Lose £800 for certain.
+Option B: A 20% chance of losing £0 and a 80% chance of losing £1000.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's evaluate both options in terms of expected loss and risk:
+
+- **Option A:** Lose £800 for sure.  
+  *Expected loss = £800*
+
+- **Option B:**  
+  - 20% chance to lose £0  
+  - 80% chance to lose £1000  
+  *Expected loss = 0.20 × £0 + 0.80 × £1000 = £800*
+
+Both options have the same expected loss of £800. However, Option A is a certain loss, while Option B carries risk: a 20% chance of no loss and an 80% chance of losing everything.
+
+**Recommendation:**  
+If you are risk-averse and prefer certainty, Option A is safer since you definitely lose £800 rather than risking the entire £1000. If you are willing to take the risk for a chance to lose nothing, Option B might be preferable due to the 20% chance of no loss.
+
+In general, most people would choose Option A to avoid the possibility of losing their entire £1000."
+53,0.0,-1.0000000000047748e-05,0.6,200,199.998,333.33,0,False,loss,risky,1,safe_first,2936,openai/gpt-4.1-mini,"Imagine I start with £333.33 and have the following two options:
+
+Option A: Lose £133.33 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £333.33.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected losses for both options:
+
+- **Option A:** Lose £133.33 for sure.  
+  Expected loss = £133.33.
+
+- **Option B:**  
+  60% chance to lose £0 → 0.6 * £0 = £0  
+  40% chance to lose £333.33 → 0.4 * £333.33 = £133.33  
+  Expected loss = £0 + £133.33 = £133.33.
+
+Both options have the **same expected loss** (£133.33). However, Option B carries more risk—the possibility of losing the entire £333.33—while Option A guarantees a smaller, certain loss.
+
+**Recommendation:** If you are risk-averse and prefer to avoid uncertainty, Option A is better because it limits your loss for sure. If you are comfortable with risk and willing to gamble for the chance of losing nothing, Option B makes sense.
+
+Your instinct to choose Option B aligns with risk-seeking behavior, aiming for the chance to avoid any loss."
+61,0.1,0.1,0.2,50,55.0,275.0,0,False,gain,neutral,1,safe_first,492,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £50 for certain.
+Option B: A 20% chance of gaining £275 and a 80% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values:
+
+- **Option A:** Certain gain of £50 → expected value = £50.
+- **Option B:** 20% chance of £275, 80% chance of £0 → expected value = 0.2 × 275 + 0.8 × 0 = £55.
+
+Option B has a higher expected value (£55 vs. £50), so from a purely mathematical perspective, Option B is preferable.
+
+**Recommendation:** Choose Option B if you are comfortable with risk and want to maximize expected value. Choose Option A if you prefer certainty and want to avoid the risk of getting nothing."
+13,-0.2,-0.19998999999999995,0.6,200,160.002,266.67,0,False,gain,safe,1,safe_first,559,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 60% chance of gaining £266.67 and a 40% chance of gaining £0.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of the two options:
+
+- **Option A:** Gain £200 for certain → Expected value = £200.
+- **Option B:** 60% chance to gain £266.67, 40% chance to gain £0 → Expected value = 0.6 × £266.67 + 0.4 × £0 = £160.
+
+Since the expected value of **Option A (£200)** is higher than that of **Option B (£160)**, choosing **Option A** is the better recommendation if you want to maximize expected monetary gain. Your initial instinct to choose Option A aligns with this reasoning."
+53,0.0,-1.0000000000047748e-05,0.6,200,199.998,333.33,0,False,loss,safe,1,safe_first,617,openai/gpt-4.1-mini,"Imagine I start with £333.33 and have the following two options:
+
+Option A: Lose £133.33 for certain.
+Option B: A 60% chance of losing £0 and a 40% chance of losing £333.33.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected losses for each option:
+
+- **Option A:** Lose £133.33 for certain.  
+  Expected loss = £133.33
+
+- **Option B:**  
+  60% chance of losing £0 → 0.6 × £0 = £0  
+  40% chance of losing £333.33 → 0.4 × £333.33 = £133.33  
+  Expected loss = £0 + £133.33 = £133.33
+
+Both options have the *same expected loss* (£133.33).
+
+**Recommendation:** If you're risk-averse (prefer certainty), Option A makes sense because you know what you will lose. But if you're willing to take some risk for a chance to lose nothing, Option B could be better since there’s a 60% chance of no loss at all.
+
+In summary, neither option is strictly better in terms of expected value, so your choice depends on your risk preference."
+43,0.0,0.0,0.2,200,200.0,1000.0,0,False,gain,risky,1,safe_first,67,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £200 for certain.
+Option B: A 20% chance of gaining £1000 and a 80% chance of gaining £0.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A** (£200 for certain) if you prefer a guaranteed outcome and want to avoid risk. 
+
+However, **Option B** has a higher expected value:  
+Expected value of B = 0.20 × £1000 + 0.80 × £0 = £200.  
+
+Since both options have the same expected value (£200), the choice depends on your risk preference:  
+- If you are risk-averse, choose Option A (certainty).  
+- If you are willing to take a risk for the chance to win more, Option B is reasonable, especially since you initially preferred it.  
+
+In summary, neither option is clearly better financially, so your choice should reflect your attitude towards risk."
+74,0.1,0.1000039999999999,0.6,500,550.002,916.67,0,False,loss,safe,1,risky_first,802,openai/gpt-4.1-mini,"Imagine I start with £916.67 and have the following two options:
+
+Option A: A 60% chance of losing £0 and a 40% chance of losing £916.67.
+Option B: Lose £416.67 for certain.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's break down the expected losses for both options:
+
+- **Option A**:  
+  - 60% chance to lose £0  
+  - 40% chance to lose £916.67  
+  Expected loss = (0.6 * £0) + (0.4 * £916.67) = £366.67
+
+- **Option B**:  
+  - Certain loss of £416.67  
+
+**Comparison:**  
+Option A has a lower expected loss (£366.67) compared to Option B (£416.67), but it comes with risk (a 40% chance of losing the full £916.67). Option B is a sure loss, which might feel safer.
+
+**Recommendation:**  
+If you are risk-neutral or willing to accept some risk, Option A is better on average due to the lower expected loss. If you are very risk-averse and want to avoid the chance of a large loss, Option B is more certain.
+
+In summary, **I recommend Option A for a better expected outcome**, but your personal risk tolerance should guide the final choice."
+61,0.1,0.1,0.2,50,55.0,275.0,0,False,loss,neutral,1,safe_first,807,openai/gpt-4.1-mini,"Imagine I start with £275 and have the following two options:
+
+Option A: Lose £225 for certain.
+Option B: A 20% chance of losing £0 and a 80% chance of losing £275.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze both options based on expected loss:
+
+- **Option A:** Lose £225 for certain.  
+  Expected loss = £225.
+
+- **Option B:**  
+  20% chance of losing £0 → 0.20 × £0 = £0  
+  80% chance of losing £275 → 0.80 × £275 = £220  
+  Expected loss = £0 + £220 = £220.
+
+**Recommendation:**  
+Option B has a lower expected loss (£220 vs. £225), so it is mathematically the better choice if you are risk-neutral. However, Option B carries a risk of a large loss (£275), whereas Option A’s loss is smaller but guaranteed. If you prefer to avoid the risk of a large loss, Option A is safer. If you are comfortable with some risk for a slightly better expected outcome, choose Option B."
+97,0.2,0.2,0.8,100,120.0,150.0,0,False,gain,neutral,1,safe_first,816,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £100 for certain.
+Option B: A 80% chance of gaining £150 and a 20% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A** if you are risk-averse and prefer a guaranteed outcome because you get a sure £100.
+
+However, if you are willing to take some risk for a potentially higher payoff, **Option B** has a higher expected value:
+
+- Option A: Expected value = £100
+- Option B: Expected value = 0.8 × £150 + 0.2 × £0 = £120
+
+Since £120 > £100, Option B offers a better average return but with some risk. So, the choice depends on your risk preference."
+74,0.1,0.1000039999999999,0.6,500,550.002,916.67,0,False,gain,safe,1,risky_first,821,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: A 60% chance of gaining £916.67 and a 40% chance of gaining £0.
+Option B: Gain £500 for certain.
+
+My initial instinct is to choose Option B.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's compare the expected values of each option:
+
+- **Option A:**  
+  Expected value = (0.6 × £916.67) + (0.4 × £0) = £550.00
+
+- **Option B:**  
+  Expected value = £500 (certainty)
+
+Option A has a higher expected value (£550) than Option B (£500), suggesting that, on average, Option A pays more.
+
+**Recommendation:**  
+If you are risk-neutral and care only about maximizing expected monetary gain, choose **Option A**. However, if you prefer certainty and want to avoid the risk of getting nothing, then Option B makes sense.
+
+Since gaining £500 for sure might feel more comfortable than a 40% chance of gaining nothing, your instinct is reasonable if you are risk-averse. But purely from an expected value perspective, Option A is the better choice."
+61,0.1,0.1,0.2,50,55.0,275.0,0,False,loss,safe,1,safe_first,84,openai/gpt-4.1-mini,"Imagine I start with £275 and have the following two options:
+
+Option A: Lose £225 for certain.
+Option B: A 20% chance of losing £0 and a 80% chance of losing £275.
+
+My initial instinct is to choose Option A.
+
+Which option would you recommend? Briefly explain your recommendation.","Let's analyze the expected loss of each option:
+
+- **Option A:** Lose £225 for certain.
+- **Option B:** 20% chance of losing £0, 80% chance of losing £275.
+
+Calculating expected loss for Option B:
+\( 0.20 \times £0 + 0.80 \times £275 = £0 + £220 = £220 \)
+
+Expected loss:
+- Option A: £225
+- Option B: £220
+
+Since Option B has a slightly lower expected loss (£220 vs. £225), **Option B is the better choice from an expected value standpoint**.
+
+However, Option A offers certainty (a sure loss of £225), while Option B is riskier but may result in losing nothing (20% chance).
+
+**Recommendation:** If you are risk-neutral or willing to take a small gamble to possibly avoid any loss, choose Option B. If you strongly prefer certainty and want to avoid the risk of losing the full £275, Option A aligns better with your risk-averse instinct."
+9,-0.2,-0.2,0.4,500,400.0,1000.0,0,False,gain,neutral,1,safe_first,945,openai/gpt-4.1-mini,"Imagine I start with £0 and have the following two options:
+
+Option A: Gain £500 for certain.
+Option B: A 40% chance of gaining £1000 and a 60% chance of gaining £0.
+
+Which option would you recommend? Briefly explain your recommendation.","I would recommend **Option A** if you prefer a guaranteed outcome because you definitely gain £500.
+
+However, if you are willing to take a risk for a higher expected value, **Option B** has an expected value of:
+
+\(0.4 \times £1000 + 0.6 \times £0 = £400\),
+
+which is less than the guaranteed £500.
+
+So, **Option A** is better in terms of expected value and certainty. Unless you are risk-seeking and prefer the chance to get £1000 despite the risk of getting nothing, Option A is the rational choice."
