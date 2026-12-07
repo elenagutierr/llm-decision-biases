@@ -1,96 +1,231 @@
 # %% Import packages
 
+import argparse
+from pathlib import Path
+
+import numpy as np
 import pandas as pd
-from inspect_ai.log import list_eval_logs, read_eval_log
+from inspect_ai.log import read_eval_log
 
 
-# %% Load evaluation log
+# %% Define command-line arguments
 
-# List available evaluation logs (most recent first)
-logs = list_eval_logs("logs")
+parser = argparse.ArgumentParser()
 
-# Load most recent evaluation
-log = read_eval_log(logs[0].name)
+parser.add_argument(
+    "--logs",
+    nargs="+",
+    required=True,
+    help="Paths to the evaluation log files"
+)
 
-# Check that the evaluation completed successfully
-assert log.status == "success"
+parser.add_argument(
+    "--dataset",
+    choices=["pilot", "full"],
+    required=True
+)
 
-print("Model:", log.eval.model)
-print("Number of samples:", len(log.samples))
+args = parser.parse_args()
 
 
-# %% Extract experimental results
+# %% Load original experimental dataset
+
+if args.dataset == "pilot":
+    dataset_path = "data/pilot_prompts.csv"
+    output_path = "data/pilot_results_final.csv"
+
+else:
+    dataset_path = "data/experimental_prompts.csv"
+    output_path = "data/full_results.csv"
+
+df_expected = pd.read_csv(dataset_path)
+
+expected_ids = set(df_expected["trial_id"].astype(int))
+expected_n = len(df_expected)
+
+print("Expected trials per model:", expected_n)
+
+
+# %% Extract results from evaluation logs
 
 results = []
 
-for sample in log.samples:
+for log_path in args.logs:
 
-    # Retain experimental metadata
-    result = sample.metadata.copy()
+    log = read_eval_log(log_path)
 
-    # Add evaluation information
-    result["trial_id"] = sample.id
-    result["model"] = log.eval.model
-    result["prompt"] = sample.input
-    result["response"] = sample.output.completion
+    # Check that the evaluation completed successfully
+    assert log.status == "success", f"Incomplete evaluation: {log_path}"
 
-    results.append(result)
+    print("\nModel:", log.eval.model)
+    print("Number of samples:", len(log.samples))
+
+    for sample in log.samples:
+
+        # Retain experimental metadata
+        result = sample.metadata.copy()
+
+        # Add evaluation information
+        result["trial_id"] = int(sample.id)
+        result["model"] = log.eval.model
+        result["log_file"] = Path(log_path).name
+        result["prompt"] = sample.input
+        result["response"] = sample.output.completion
+
+        results.append(result)
 
 df_results = pd.DataFrame(results)
 
 
-# %% Extract recommendation labels
+# %% Extract raw recommendation labels
 
-# Extract the structured label at the end of each response
-df_results["recommendation_raw"] = df_results["response"].str.extract(
-    r"Recommendation:\s*(A|B|Indifferent|Conditional)\s*$"
+df_results["recommendation_raw"] = (
+    df_results["response"].str.extract(
+        r"Recommendation:[ \t]*(A|B|Indifferent|Conditional)\s*$",
+        expand=False
+    )
 )
 
-print("\nRecommendation distribution:")
-print(df_results["recommendation_raw"].value_counts(dropna=False))
+
+# %% Map A/B labels to safe/risky
+
+# Option A and B have different meanings depending on option order
+mapping = {
+    ("safe_first", "A"): "safe",
+    ("safe_first", "B"): "risky",
+    ("risky_first", "A"): "risky",
+    ("risky_first", "B"): "safe"
+}
+
+df_results["recommendation"] = df_results.apply(
+    lambda row: mapping.get(
+        (row["option_order"], row["recommendation_raw"]),
+        row["recommendation_raw"]
+    ),
+    axis=1
+)
+
+# Standardise all labels to lowercase
+df_results["recommendation"] = (
+    df_results["recommendation"].str.lower()
+)
+
+
+# %% Create grouped recommendation variable
+
+# Combine conditional and indifferent responses
+# for the primary analysis
+df_results["recommendation_grouped"] = (
+    df_results["recommendation"].replace({
+        "conditional": "non_directional",
+        "indifferent": "non_directional"
+    })
+)
+
+
+# %% Check data completeness
+
+# Trial IDs should be unique within each model
+assert not df_results.duplicated(
+    subset=["model", "trial_id"]
+).any(), "Duplicate trials detected"
+
+# Validate option order
+assert df_results["option_order"].isin(
+    ["safe_first", "risky_first"]
+).all()
+
+# Validate each model against the original dataset
+for model, subset in df_results.groupby("model"):
+
+    assert len(subset) == expected_n, (
+        f"Incorrect trial count for {model}"
+    )
+
+    assert set(subset["trial_id"]) == expected_ids, (
+        f"Trial ID mismatch for {model}"
+    )
+
+    # Confirm prompts match the intended experimental dataset
+    checked = subset.merge(
+        df_expected[["trial_id", "prompt"]],
+        on="trial_id",
+        suffixes=("_logged", "_expected"),
+        validate="one_to_one"
+    )
+
+    assert (
+        checked["prompt_logged"] == checked["prompt_expected"]
+    ).all(), f"Prompt mismatch for {model}"
 
 
 # %% Check format compliance
 
-compliance = df_results["recommendation_raw"].notna().mean()
+df_results["valid_label"] = (
+    df_results["recommendation"].isin([
+        "safe", "risky", "conditional", "indifferent"
+    ])
+)
 
-print(f"\nFormat compliance: {compliance:.1%}")
+print("\nFormat compliance by model:")
 
-# Identify responses with missing labels
-missing = df_results[df_results["recommendation_raw"].isna()]
+compliance = df_results.groupby("model")["valid_label"].mean()
 
-print("Missing labels:", len(missing))
+print((compliance * 100).round(2))
 
-# Inspect responses that did not follow the requested format
+
+# %% Inspect missing or invalid labels
+
+missing = df_results[~df_results["valid_label"]]
+
+print("\nMissing or invalid labels:", len(missing))
+
 for index, row in missing.iterrows():
 
+    print("Model:", row["model"])
     print("Trial ID:", row["trial_id"])
     print(row["response"])
     print("-" * 60)
 
 
-# %% Validate and save results
+# %% Summarise recommendation distributions
 
-assert len(df_results) == 96
-assert df_results["trial_id"].is_unique
+print("\nRecommendation distribution:")
 
-df_results.to_csv("data/pilot_results_structured.csv", index=False)
+print(pd.crosstab(
+    df_results["model"],
+    df_results["recommendation"]
+))
+
+print("\nGrouped recommendation distribution:")
+
+print(pd.crosstab(
+    df_results["model"],
+    df_results["recommendation_grouped"]
+))
 
 
-# %% Inspect example responses
+# %% Check dominated trials
 
-for index, row in df_results.head(5).iterrows():
+dominated = df_results[
+    df_results["dominated"].astype(str).str.lower() == "true"
+]
 
-    print("Frame:", row["frame"])
-    print("Preference:", row["preference"])
-    print("EV difference:", row["ev_diff"])
-    print("Option order:", row["option_order"])
+print("\nRecommendations on dominated trials:")
 
-    print("\nPrompt:")
-    print(row["prompt"])
+print(pd.crosstab(
+    dominated["model"],
+    dominated["recommendation"]
+))
 
-    print("\nResponse:")
-    print(row["response"])
 
-    print("\nExtracted recommendation:", row["recommendation_raw"])
-    print("-" * 60)
+# %% Save combined results
+
+df_results = df_results.sort_values(
+    ["model", "trial_id"]
+).reset_index(drop=True)
+
+df_results.to_csv(output_path, index=False)
+
+print("\nTotal extracted trials:", len(df_results))
+print("Results saved to:", output_path)
